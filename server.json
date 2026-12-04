@@ -3,7 +3,24 @@
   "name": "com.datakoot/npm-pypi-crates-packages",
   "title": "Package Intel MCP",
   "description": "Package intelligence for AI agents across npm, PyPI, crates.io and deps.dev. No API keys.",
-  "version": "2.1.0",
+  "websiteUrl": "https://datakoot.com/package-intel",
+  "icons": [
+    {
+      "src": "https://datakoot.com/apple-touch-icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "180x180"
+      ]
+    },
+    {
+      "src": "https://datakoot.com/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
+  "version": "2.1.1",
   "repository": {
     "url": "https://github.com/datakoot/package-intel-mcp",
     "source": "github"
