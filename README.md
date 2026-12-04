@@ -1,5 +1,7 @@
 # Package Intel MCP — by Datakoot
 
+[![datakoot/package-intel-mcp MCP server](https://glama.ai/mcp/servers/datakoot/package-intel-mcp/badges/score.svg)](https://glama.ai/mcp/servers/datakoot/package-intel-mcp)
+
 Software supply-chain intelligence for AI agents — as MCP tools your agent can call mid-task, so it can vet a dependency *before* it installs it. Covers npm, PyPI and crates.io. No API keys.
 
 ## Tools
